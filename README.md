@@ -88,4 +88,4 @@ This project is open-source software licensed under the [MIT License](LICENSE).
 
 ---
 
-**Developed by Disath Damsutha & Contributors**
+**Developed by Disath Damsutha, Chethana Rahul & Contributors**
